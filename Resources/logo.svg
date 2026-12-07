@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <!-- PB Space: Hörer in der Mitte, Entfernungsbogen, Quelle als Punkt -->
+  <rect x="4" y="4" width="248" height="248" rx="56" fill="#111111"/>
+  <rect x="4.5" y="4.5" width="247" height="247" rx="55.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+  <g fill="none" stroke="#38bdf8" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="128" cy="150" r="20"/>
+    <path d="M 74 112 A 70 70 0 0 1 182 112"/>
+    <circle cx="170" cy="70" r="10"/>
+  </g>
+</svg>
